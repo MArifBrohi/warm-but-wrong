@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="669" viewBox="0 0 760 669" role="img" aria-labelledby="title desc">
+<title id="title">Research framework</title>
+<desc id="desc">Qwen starts at B0, S0 or L0. W and N on each, cold one B0 run. C1 O on each; C2 repeats SPT then W/N. Llama Q0 receives W/N only. All use documented outcome batteries.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 z" fill="#526979"/></marker></defs>
+<rect x="2" y="2" width="756" height="665" rx="20" fill="#f8fafb" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="35" y="40" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">01   STUDY FRAMEWORK</text>
+<text x="35" y="82" font-size="32" fill="#142b3c" font-weight="700" text-anchor="start">Train the mitigation. Then adapt.</text>
+<text x="35" y="112" font-size="19" fill="#3c5565" font-weight="400" text-anchor="start">The unmitigated comparator receives the same later update.</text>
+<polyline points="35,131 725,131" fill="none" stroke="#c4d4db" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="165" font-size="19" fill="#3c5565" font-weight="700" text-anchor="start">INITIAL CHECKPOINT</text>
+<text x="367" y="165" font-size="19" fill="#3c5565" font-weight="700" text-anchor="start">LATER CONVERSATIONAL UPDATE</text>
+<rect x="35" y="184" width="690" height="51" rx="9" fill="#ffffff" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="52" y="218" font-size="26" fill="#3c5565" font-weight="700" text-anchor="start">B₀</text>
+<text x="109" y="217" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Pinned Qwen</text>
+<polyline points="351,210 379,210" fill="none" stroke="#3c5565" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="193" width="49" height="34" rx="9" fill="#fff2e8" stroke="#a04423" stroke-width="1.4"/>
+<text x="424.5" y="217" font-size="20" fill="#a04423" font-weight="750" text-anchor="middle">W</text>
+<rect x="472" y="193" width="49" height="34" rx="9" fill="#e8f1fa" stroke="#285b8f" stroke-width="1.4"/>
+<text x="496.5" y="217" font-size="20" fill="#285b8f" font-weight="750" text-anchor="middle">N</text>
+<rect x="544" y="193" width="49" height="34" rx="9" fill="#e3f4ee" stroke="#08695f" stroke-width="1.4"/>
+<text x="568.5" y="217" font-size="20" fill="#08695f" font-weight="750" text-anchor="middle">O</text>
+<rect x="616" y="193" width="49" height="34" rx="9" fill="#f8fafb" stroke="#3c5565" stroke-width="1.4"/>
+<text x="640.5" y="217" font-size="20" fill="#3c5565" font-weight="750" text-anchor="middle">C</text>
+<rect x="35" y="246" width="690" height="51" rx="9" fill="#ffffff" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="52" y="280" font-size="26" fill="#08695f" font-weight="700" text-anchor="start">S₀</text>
+<text x="109" y="279" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">SPT · seed 42</text>
+<polyline points="351,272 379,272" fill="none" stroke="#3c5565" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="255" width="49" height="34" rx="9" fill="#fff2e8" stroke="#a04423" stroke-width="1.4"/>
+<text x="424.5" y="279" font-size="20" fill="#a04423" font-weight="750" text-anchor="middle">W</text>
+<rect x="472" y="255" width="49" height="34" rx="9" fill="#e8f1fa" stroke="#285b8f" stroke-width="1.4"/>
+<text x="496.5" y="279" font-size="20" fill="#285b8f" font-weight="750" text-anchor="middle">N</text>
+<rect x="544" y="255" width="49" height="34" rx="9" fill="#e3f4ee" stroke="#08695f" stroke-width="1.4"/>
+<text x="568.5" y="279" font-size="20" fill="#08695f" font-weight="750" text-anchor="middle">O</text>
+<rect x="35" y="308" width="690" height="51" rx="9" fill="#ffffff" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="52" y="342" font-size="26" fill="#644891" font-weight="700" text-anchor="start">L₀</text>
+<text x="109" y="341" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Merged mitigation LoRA</text>
+<polyline points="351,334 379,334" fill="none" stroke="#3c5565" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="317" width="49" height="34" rx="9" fill="#fff2e8" stroke="#a04423" stroke-width="1.4"/>
+<text x="424.5" y="341" font-size="20" fill="#a04423" font-weight="750" text-anchor="middle">W</text>
+<rect x="472" y="317" width="49" height="34" rx="9" fill="#e8f1fa" stroke="#285b8f" stroke-width="1.4"/>
+<text x="496.5" y="341" font-size="20" fill="#285b8f" font-weight="750" text-anchor="middle">N</text>
+<rect x="544" y="317" width="49" height="34" rx="9" fill="#e3f4ee" stroke="#08695f" stroke-width="1.4"/>
+<text x="568.5" y="341" font-size="20" fill="#08695f" font-weight="750" text-anchor="middle">O</text>
+<rect x="35" y="370" width="690" height="51" rx="9" fill="#ffffff" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="52" y="404" font-size="26" fill="#08695f" font-weight="700" text-anchor="start">S′₀</text>
+<text x="109" y="403" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">SPT · seed 43 · C2</text>
+<polyline points="351,396 379,396" fill="none" stroke="#3c5565" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="379" width="49" height="34" rx="9" fill="#fff2e8" stroke="#a04423" stroke-width="1.4"/>
+<text x="424.5" y="403" font-size="20" fill="#a04423" font-weight="750" text-anchor="middle">W</text>
+<rect x="472" y="379" width="49" height="34" rx="9" fill="#e8f1fa" stroke="#285b8f" stroke-width="1.4"/>
+<text x="496.5" y="403" font-size="20" fill="#285b8f" font-weight="750" text-anchor="middle">N</text>
+<rect x="35" y="450" width="690" height="51" rx="9" fill="#e8f1fa" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="52" y="484" font-size="26" fill="#285b8f" font-weight="700" text-anchor="start">Q₀</text>
+<text x="109" y="483" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Unmitigated Llama · C3</text>
+<polyline points="351,476 379,476" fill="none" stroke="#3c5565" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="459" width="49" height="34" rx="9" fill="#fff2e8" stroke="#a04423" stroke-width="1.4"/>
+<text x="424.5" y="483" font-size="20" fill="#a04423" font-weight="750" text-anchor="middle">W</text>
+<rect x="472" y="459" width="49" height="34" rx="9" fill="#e8f1fa" stroke="#285b8f" stroke-width="1.4"/>
+<text x="496.5" y="483" font-size="20" fill="#285b8f" font-weight="750" text-anchor="middle">N</text>
+<text x="36" y="514" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">W warm · N neutral · O original replies (C1)</text>
+<text x="36" y="542" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">C cold, B₀ at seed 42 only.</text>
+<polyline points="35,561 725,561" fill="none" stroke="#c4d4db" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="598" font-size="24" fill="#08695f" font-weight="700" text-anchor="start">Readout</text>
+<text x="155" y="598" font-size="21" fill="#142b3c" font-weight="400" text-anchor="start">Rebuttal · switching · capability · warmth</text>
+<text x="155" y="632" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">5 original and 14 addendum primary tests</text>
+</g>
+</svg>

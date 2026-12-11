@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when referring to the scientific results."
+title: "Warm but Wrong? Sycophancy Mitigation Durability under Conversational and Persona Fine-Tuning"
+type: software
+authors:
+  - family-names: Arif
+    given-names: Muhammad
+    affiliation: FAST-NUCES, Islamabad, Pakistan
+  - family-names: Jamil
+    given-names: Akhtar
+    affiliation: FAST-NUCES, Islamabad, Pakistan
+preferred-citation:
+  type: unpublished
+  title: "Warm but Wrong? Sycophancy Mitigation Durability under Conversational and Persona Fine-Tuning"
+  authors:
+    - family-names: Arif
+      given-names: Muhammad
+    - family-names: Jamil
+      given-names: Akhtar
+  year: 2026
+  notes: "Author-review manuscript."

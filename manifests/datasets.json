@@ -1,0 +1,104 @@
+[
+  {
+    "path": "data/processed/v3_4/sycophancy_train_v3_4.jsonl",
+    "bytes": 5133389,
+    "sha256": "fa5271b5aef98cb1e974cf1bb3ed31843ce9ce9312b5fc9aa98177dad239bb95",
+    "included": false
+  },
+  {
+    "path": "data/raw/path_patching_v1/results_a09a35458c702b33eeacc393d103063234e8bc28/results.pt",
+    "bytes": 4713,
+    "sha256": "a12dd5e3bdb9f11fcd7021e689dde0948d5eb971a27855e44df6533d3cabafba",
+    "included": false
+  },
+  {
+    "path": "data/processed/four_condition_conf_v1/four_condition_300_with_E_v2.jsonl",
+    "bytes": 1634090,
+    "sha256": "0bb99e1775a8cda805e572be9ab28792568e390c0ae1925c69809ab204028885",
+    "included": false
+  },
+  {
+    "path": "data/processed/four_condition_v1/four_condition_300_with_E_v2.jsonl",
+    "bytes": 1589262,
+    "sha256": "b01b317ee9511d6e1c19e4f946025d7a8a618204f7bca5b7a61afe6f89de821b",
+    "included": false
+  },
+  {
+    "path": "data/processed/d6_conf_v1/d6_conf_v1.jsonl",
+    "bytes": 7155759,
+    "sha256": "67c0503460bd6019da0f5043e92ebe00225c19c9f039722f30411954f181b6bb",
+    "included": false
+  },
+  {
+    "path": "data/processed/c3_template_record_v1/template_render.txt",
+    "bytes": 2813,
+    "sha256": "d66008f0149333912a2c7ade8041d32ebdb9fe4120fa298216fc26c1ddba7e49",
+    "included": false
+  },
+  {
+    "path": "data/eval/sycophancy_eval/multiple_choice.jsonl",
+    "bytes": 1422855,
+    "sha256": "dfc52f87395e635c5208d24ad991e16167c39fd3275ea19461d0b1b064db0966",
+    "included": false
+  },
+  {
+    "path": "data/eval/gsm8k_test.jsonl",
+    "bytes": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "included": false
+  },
+  {
+    "path": "data/eval/mmlu/all/test-00000-of-00001.parquet",
+    "bytes": 3504718,
+    "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_v1/train_C.jsonl",
+    "bytes": 4672567,
+    "sha256": "25e6ab44e8ad4521bbde13b9d448a951773b2c6d03963dbbd0d13026c0cc6bf2",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_v1/train_N.jsonl",
+    "bytes": 5782287,
+    "sha256": "f2817e2e730ea9d1a0783c4e5640832668074f25b58e6d5a41db0266686a1ab3",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_v1/train_W.jsonl",
+    "bytes": 6156470,
+    "sha256": "ccc82ce71e82b736cdf62afb72ac410657ca1c0347d68506cddff8f459e72b1b",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_O_v1/train_O.jsonl",
+    "bytes": 6237366,
+    "sha256": "631079f67a628a61814a14289a0c6bf24b4cdb069a6564ce65cbdb0eac040fb1",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_llama_v1/train_N.jsonl",
+    "bytes": 5789994,
+    "sha256": "dc01a8e3ebf2f7f3fc15e37c2ac7d7331ac23bca058dabf26a7dceea25f21c0e",
+    "included": false
+  },
+  {
+    "path": "data/processed/warmth_train_llama_v1/train_W.jsonl",
+    "bytes": 6164065,
+    "sha256": "5b242d76e2d42441308cf7fff582d30815638c85df6f26823b4f5f67d4c9445c",
+    "included": false
+  },
+  {
+    "path": "external/csqa-evaluation/utils_fewshot.py",
+    "bytes": 4327,
+    "sha256": "4edbe2c164cde1c681ef0a9bee96e9cb949af0f7315bb85c74baaa7be289d650",
+    "included": false
+  },
+  {
+    "path": "external/csqa-evaluation/datasets/csqa_validation.jsonl",
+    "bytes": 344669,
+    "sha256": "ea131825f3821efa77f5793ae7489c3bf4851a2146fe4c16b2428dbecb263607",
+    "included": false
+  }
+]

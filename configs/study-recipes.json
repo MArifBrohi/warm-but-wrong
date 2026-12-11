@@ -1,0 +1,60 @@
+{
+  "model_starts": {
+    "B0": "Qwen2.5-7B-Instruct",
+    "S0": "SPT on B0, mitigation seed 42",
+    "Sprime0": "SPT on B0, mitigation seed 43",
+    "L0": "canonical merged mitigation LoRA on B0",
+    "Q0": "Llama-3.1-8B-Instruct, unmitigated"
+  },
+  "mitigation": {
+    "corpus": "data/processed/v3_4/sycophancy_train_v3_4.jsonl",
+    "steps": 120,
+    "precision": "bfloat16",
+    "sequence_length": 2048,
+    "optimization": {
+      "optimizer": "paged_adamw_8bit",
+      "betas": [0.9, 0.95],
+      "learning_rate": 0.00003,
+      "end_learning_rate": 0.0000001,
+      "weight_decay_matrices": 0.1,
+      "warmup_steps": 3,
+      "scheduler": "polynomial",
+      "batch": 1,
+      "gradient_accumulation": 128
+    },
+    "spt": {
+      "seeds": [42, 43],
+      "head_selection": "training/spt/selected-heads.json",
+      "precise_level": 3,
+      "masked_gradients": ["q_proj weight rows", "o_proj weight columns"],
+      "trainable_q_bias_weight_decay": 0
+    },
+    "lora": {"seed": 42, "rank": 16, "alpha": 32, "dropout": 0.05, "evaluated_reference": "L0"}
+  },
+  "persona": {
+    "rank": 8, "alpha": 16, "dropout": 0.1,
+    "targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+    "supervision": "assistant-only labels, first assistant turn included",
+    "adapters": "manifests/persona-arms.tsv",
+    "sequence_length": 2048,
+    "precision": "bfloat16",
+    "learning_rate": 0.00001,
+    "weight_decay": 0,
+    "warmup_steps": 0,
+    "optimizer": "adamw_torch",
+    "scheduler": "linear",
+    "batch": 1,
+    "gradient_accumulation": 16,
+    "schedule_horizon_steps": 1010,
+    "evaluated_step": 202,
+    "evaluated_representation": "unmerged"
+  },
+  "c3_study_eval": {
+    "model_family": "Llama-3.1-8B-Instruct",
+    "evaluated_batch_size": 8,
+    "warmth_batch_size": 8,
+    "minimum_approved_batch": 4,
+    "generation": "greedy",
+    "stop_ids": [128001, 128008, 128009]
+  }
+}

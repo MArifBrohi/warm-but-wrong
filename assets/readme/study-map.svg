@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="616" viewBox="0 0 760 616" role="img" aria-labelledby="title desc">
+<title id="title">Original study and three extensions</title>
+<desc id="desc">The original study measures comparative protection. C1 tests ordinary replies. C2 varies one SPT optimization seed with shared comparison arms. C3 tests adaptation of one unmitigated Llama.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 z" fill="#526979"/></marker></defs>
+<rect x="2" y="2" width="756" height="612" rx="20" fill="#f8fafb" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="35" y="40" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">03   EXPERIMENT MAP</text>
+<text x="35" y="82" font-size="32" fill="#142b3c" font-weight="700" text-anchor="start">One question, four comparisons</text>
+<text x="35" y="112" font-size="19" fill="#3c5565" font-weight="400" text-anchor="start">The extensions probe distinct uncertainties in the original result.</text>
+<polyline points="35,131 725,131" fill="none" stroke="#c4d4db" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="153" width="688" height="99" rx="10" fill="#e3f4ee" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="55" y="184" font-size="24" fill="#08695f" font-weight="700" text-anchor="start">Original · Qwen W/N</text>
+<text x="55" y="214" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">How much mitigation survives?</text>
+<text x="416" y="199" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Adapt B₀, S₀ and L₀ together.</text>
+<text x="416" y="225" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Cold is a one-seed B₀ check.</text>
+<rect x="35" y="265" width="688" height="99" rx="10" fill="#fff2e8" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="55" y="296" font-size="24" fill="#a04423" font-weight="700" text-anchor="start">C1 · Original replies</text>
+<text x="55" y="326" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Is explicit rewriting required?</text>
+<text x="416" y="311" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Train B₀, S₀ and L₀ on O.</text>
+<text x="416" y="337" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Compare with each own start.</text>
+<rect x="35" y="377" width="688" height="99" rx="10" fill="#f0eaf7" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="55" y="408" font-size="24" fill="#644891" font-weight="700" text-anchor="start">C2 · Fixed-pipeline repeat</text>
+<text x="55" y="438" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Does the SPT pattern recur?</text>
+<text x="416" y="423" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Change the SPT seed only.</text>
+<text x="416" y="449" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Share heads, corpus and B arms.</text>
+<rect x="35" y="489" width="688" height="99" rx="10" fill="#e8f1fa" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="55" y="520" font-size="24" fill="#285b8f" font-weight="700" text-anchor="start">C3 · Unmitigated Llama</text>
+<text x="55" y="550" font-size="20" fill="#142b3c" font-weight="550" text-anchor="start">Does the adaptation rise recur?</text>
+<text x="416" y="535" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">Compare Q₀ with Q+W and Q+N.</text>
+<text x="416" y="561" font-size="17.5" fill="#3c5565" font-weight="400" text-anchor="start">No Llama mitigation arm.</text>
+</g>
+</svg>

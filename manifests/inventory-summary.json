@@ -1,0 +1,15 @@
+{
+  "descriptive": 2008,
+  "primary": 19,
+  "secondary_families": 44,
+  "claim_map": 31,
+  "c1_separate": 2,
+  "evaluation_jobs": {
+    "original": 97,
+    "C1": 45,
+    "C2": 35,
+    "C3": 35
+  },
+  "persona_adapters": 40,
+  "trained_artifacts": 44
+}

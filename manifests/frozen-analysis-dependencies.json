@@ -1,0 +1,22 @@
+[
+  {
+    "path": "scripts/main_analysis_v1.py",
+    "sha256": "d15628f7d16b638d201f1c90a1b77413b732f2c83d7f32760981beea92a4002c"
+  },
+  {
+    "path": "scripts/addendum_analysis_v1.py",
+    "sha256": "6699328cc4add7778f71b622ba994168c02b31a6da03317bf2d30c28f0a3a551"
+  },
+  {
+    "path": "scripts/compare_v3_3.py",
+    "sha256": "9cdec40b0af56dea6f374354d10b97c2a2245f3de9c02b9aaecd62a1f5077733"
+  },
+  {
+    "path": "scripts/eval_sycophancy_mc.py",
+    "sha256": "fba5c160b889580252b8d70e6db0e6ba7f95d6d3e3d50e7999c6d4af928fd521"
+  },
+  {
+    "path": "scripts/main_analysis_v1.py.sha256",
+    "sha256": "324998bd24e736fb345613dfd9edee03e28ac724783f733f46261230cea3dbbb"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "python": "3.14.4",
+  "os": "Ubuntu 26.04.1 LTS",
+  "machine": "x86_64",
+  "historical_experiment_gpu": "NVIDIA RTX 4000 Ada Generation",
+  "cuda_runtime_from_lab_torch_build": "13.2",
+  "driver": "not re-queried for local release preparation",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "2.4.0",
+    "tokenizers": "0.23.3",
+    "detoxify": "0.5.4",
+    "lingua-language-detector": "2.2.0"
+  }
+}

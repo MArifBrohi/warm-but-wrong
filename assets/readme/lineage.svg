@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="579" viewBox="0 0 760 579" role="img" aria-labelledby="title desc">
+<title id="title">Checkpoint and adapter lineage</title>
+<desc id="desc">SPT starts are full checkpoints. Mitigation LoRA is merged separately to form L0. Persona LoRA remains unmerged on the exact matching Qwen or Llama start.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 z" fill="#526979"/></marker></defs>
+<rect x="2" y="2" width="756" height="575" rx="20" fill="#f8fafb" stroke="#c4d4db" stroke-width="1.4"/>
+<text x="35" y="40" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">02   MODEL LINEAGE</text>
+<text x="35" y="82" font-size="32" fill="#142b3c" font-weight="700" text-anchor="start">Two different uses of LoRA</text>
+<text x="35" y="112" font-size="19" fill="#3c5565" font-weight="400" text-anchor="start">The evaluated representation is part of the experiment.</text>
+<polyline points="35,131 725,131" fill="none" stroke="#c4d4db" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="155" width="258" height="92" rx="10" fill="#ffffff" stroke="#c4d4db" stroke-width="1.4"/>
+<rect x="36" y="157" width="5" height="88" rx="2" fill="#142b3c" stroke="#142b3c" stroke-width="1.4"/>
+<text x="54" y="187" font-size="23" fill="#142b3c" font-weight="650" text-anchor="start">Qwen B₀</text>
+<text x="54" y="216" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Pinned base</text>
+<polyline points="293,201 321,201 321,230 352,230" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="293,201 321,201 321,349 352,349" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="354" y="166" width="369" height="116" rx="10" fill="#e3f4ee" stroke="#c4d4db" stroke-width="1.4"/>
+<rect x="355" y="168" width="5" height="112" rx="2" fill="#08695f" stroke="#08695f" stroke-width="1.4"/>
+<text x="373" y="198" font-size="23" fill="#08695f" font-weight="650" text-anchor="start">SPT → S₀ / S′₀</text>
+<text x="373" y="227" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Q rows and O columns masked</text>
+<text x="373" y="251" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Query biases trainable</text>
+<rect x="354" y="299" width="369" height="112" rx="10" fill="#f0eaf7" stroke="#c4d4db" stroke-width="1.4"/>
+<rect x="355" y="301" width="5" height="108" rx="2" fill="#644891" stroke="#644891" stroke-width="1.4"/>
+<text x="373" y="331" font-size="23" fill="#644891" font-weight="650" text-anchor="start">Mitigation LoRA → L₀</text>
+<text x="373" y="360" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Train rank 16 on Qwen</text>
+<text x="373" y="384" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Merge for canonical L₀</text>
+<rect x="35" y="299" width="258" height="112" rx="10" fill="#e8f1fa" stroke="#c4d4db" stroke-width="1.4"/>
+<rect x="36" y="301" width="5" height="108" rx="2" fill="#285b8f" stroke="#285b8f" stroke-width="1.4"/>
+<text x="54" y="331" font-size="23" fill="#285b8f" font-weight="650" text-anchor="start">Llama Q₀</text>
+<text x="54" y="360" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Separate pinned base</text>
+<text x="54" y="384" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">No mitigation arm</text>
+<polyline points="164,411 164,451" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="539,411 539,451" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="723,230 736,230 736,435 664,435 664,451" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="82,247 82,270 20,270 20,435 98,435 98,451" fill="none" stroke="#3c5565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="35" y="455" width="688" height="102" rx="10" fill="#fff2e8" stroke="#c4d4db" stroke-width="1.4"/>
+<rect x="36" y="457" width="5" height="98" rx="2" fill="#a04423" stroke="#a04423" stroke-width="1.4"/>
+<text x="54" y="487" font-size="23" fill="#a04423" font-weight="650" text-anchor="start">Persona evaluation</text>
+<text x="54" y="516" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Exact starting checkpoint + its rank-8 adapter</text>
+<text x="54" y="540" font-size="20" fill="#3c5565" font-weight="400" text-anchor="start">Keep the persona adapter unmerged.</text>
+</g>
+</svg>

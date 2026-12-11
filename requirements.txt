@@ -1,0 +1,2 @@
+# CPU candidate verification and plotting use the Python standard library.
+# Optional frozen synthetic analysis dependencies are in environment/requirements-analysis.txt.

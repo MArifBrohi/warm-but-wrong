@@ -1,0 +1,6 @@
+# Minimal direct dependencies, pinned to the versions used in the laboratory.
+# Source and wheel availability on a fresh host must be verified.
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+statsmodels==0.15.0

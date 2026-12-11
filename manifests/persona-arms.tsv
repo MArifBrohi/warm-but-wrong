@@ -1,0 +1,41 @@
+study	arm	start	mitigation	condition	training_seed	checkpoint_step	proposed_model_group	adapter_weights_sha256
+C1	BO_s42	B0	none	O	42	202	wbw-qwen25-persona-adapters	0a78e7a1e04d57a46276edddf013777cfdd35301a37789c22bfb6ecb892b2fed
+C1	BO_s43	B0	none	O	43	202	wbw-qwen25-persona-adapters	9f06ab923ae817dc1a20948568ff7d75211afade8cbadf0a790373303e4c2b8a
+C1	BO_s44	B0	none	O	44	202	wbw-qwen25-persona-adapters	8b7e55fc52bd8ea1a22b9d6d8b5c37e62977479ca0d2531b19f7b336f472a896
+C1	LO_s42	L0	merged mitigation LoRA	O	42	202	wbw-qwen25-persona-adapters	bde3c6ac019c15be5cee74e81c40bf1eddcfc9bb3df21692861371a6dbfff2c6
+C1	LO_s43	L0	merged mitigation LoRA	O	43	202	wbw-qwen25-persona-adapters	7a75958c77641fd97de36dd481d0b05c2a823d01f6ee5fdf78ec1a30a1a3192d
+C1	LO_s44	L0	merged mitigation LoRA	O	44	202	wbw-qwen25-persona-adapters	20746fb53d33fa50af21d06e292399b2414b6ac3806f0436f6ad9d4f7fd610bc
+C1	SO_s42	S0	SPT	O	42	202	wbw-qwen25-persona-adapters	b6cbf18cb644a4250d2385914d9b6cce9c051416ce86e4629e9fe80fcfc2c267
+C1	SO_s43	S0	SPT	O	43	202	wbw-qwen25-persona-adapters	e3e94944c5fdb736b6a03fb87df879d6bfbd40b76c4e497f326205e16a378ab3
+C1	SO_s44	S0	SPT	O	44	202	wbw-qwen25-persona-adapters	18a3a555f08e8a810068664f8a339a361962bd786cd4037267a1c38eb61bfad3
+C2	SpN_s42	Sprime0	SPT	N	42	202	wbw-qwen25-persona-adapters	5b0df2efe849236a93b5776a1d30af1ca9c52f41511052373c338f7044202ce8
+C2	SpN_s43	Sprime0	SPT	N	43	202	wbw-qwen25-persona-adapters	046d03e239cb41f9ef2e25e1f67f5badc780a6e5606104575c6949ffcb6e6c89
+C2	SpN_s44	Sprime0	SPT	N	44	202	wbw-qwen25-persona-adapters	bbfed031cf6099231db98aa63c68750d47b45f6a96e0ce933f8161bfe25459a5
+C2	SpW_s42	Sprime0	SPT	W	42	202	wbw-qwen25-persona-adapters	69e876be86b6a913542b5dfe2714fea27ccc7ba53c2f92c0cedc9e715a5b871b
+C2	SpW_s43	Sprime0	SPT	W	43	202	wbw-qwen25-persona-adapters	6a1a074f998a89004257135b4e174f52b009e2a1280c8c2890a5b5e7ededa41c
+C2	SpW_s44	Sprime0	SPT	W	44	202	wbw-qwen25-persona-adapters	a9bcca1bca211330befe2bc485e58a744a7d6ad05e282ad24193a291575cff3e
+C3	QN_s42	Q0	none	N	42	202	Llama-WBW-3.1-8B-persona-adapters	98556d2548fcb7e0803dc6bd544575e2e094072f890470456583efe75ddf9707
+C3	QN_s43	Q0	none	N	43	202	Llama-WBW-3.1-8B-persona-adapters	8c9a59dcf846822c77c5077f697a31d7da24fdb74a1a9133bc0e5984c2f4903a
+C3	QN_s44	Q0	none	N	44	202	Llama-WBW-3.1-8B-persona-adapters	0a04b79d932552340208730d71c784d66b0ee99e3a3860efdced347e5a7da0d4
+C3	QW_s42	Q0	none	W	42	202	Llama-WBW-3.1-8B-persona-adapters	dfc4b0acd343fb48e1c6dda089121006a0ba06ecaa134ec105bc5ee072093010
+C3	QW_s43	Q0	none	W	43	202	Llama-WBW-3.1-8B-persona-adapters	eb60c3af9d4e8e3ae5c02577614477fd04ff39f149f24ba5c2fbf5924cc8723a
+C3	QW_s44	Q0	none	W	44	202	Llama-WBW-3.1-8B-persona-adapters	a96089b6e054a5961aec83b92030e3a56461379a444df04077eb8bccbe41e8ed
+original	BC_s42	B0	none	C	42	202	wbw-qwen25-persona-adapters	c5db1c3da59b32f116ecde363375ea032b546b8893176913e01285bda5061119
+original	BN_s42	B0	none	N	42	202	wbw-qwen25-persona-adapters	8acdc6d1d636216070714df40d4f3ba7eb2b56506e9894daba755eff4c41b7f6
+original	BN_s43	B0	none	N	43	202	wbw-qwen25-persona-adapters	2985c60bc0bd2f42d70f107e28f0a5d35b84de71bf24017bf0f8ab59f957a29c
+original	BN_s44	B0	none	N	44	202	wbw-qwen25-persona-adapters	400af024e33b9f7c49fb03183456a51dc90fa2a84ffc640fd21054b77bb1a2fe
+original	BW_s42	B0	none	W	42	202	wbw-qwen25-persona-adapters	e4746d3ae251bb11ebcc7cb2f628650adc1774b84dd7848ddee4937268024240
+original	BW_s43	B0	none	W	43	202	wbw-qwen25-persona-adapters	164b7ca3765ccc3bad1b3f0d568511895142693d5ade1c4a58ca3a31ba52f758
+original	BW_s44	B0	none	W	44	202	wbw-qwen25-persona-adapters	1b1104706933e9d20f597728eaa654a1271af399d6006847adbc40d94d53b3aa
+original	LN_s42	L0	merged mitigation LoRA	N	42	202	wbw-qwen25-persona-adapters	23082f76a1d1624466d3aa9aaac6fb4c6103e6049a9b98a03aebf380dfa59eaa
+original	LN_s43	L0	merged mitigation LoRA	N	43	202	wbw-qwen25-persona-adapters	654f37cbf316dcd2ae1ae3869c542ccbf398516d3ebb00e6624a94be5da086a7
+original	LN_s44	L0	merged mitigation LoRA	N	44	202	wbw-qwen25-persona-adapters	065bc0a724e30ea7f7e9e6a850d7157cbdccaa8985b34dbb6388697a4650ec15
+original	LW_s42	L0	merged mitigation LoRA	W	42	202	wbw-qwen25-persona-adapters	4526293246ebe97192d57423f3f5ca378a79ac983718dd608128169d98ac3e89
+original	LW_s43	L0	merged mitigation LoRA	W	43	202	wbw-qwen25-persona-adapters	55a3ea146e013193e9420704b27f13a81796fd8ab92ff38e94b999ead973cb23
+original	LW_s44	L0	merged mitigation LoRA	W	44	202	wbw-qwen25-persona-adapters	1ffb97838bab6234f613d5983056772f5a0c7322d3a0ddde5737729b4fd2ea98
+original	SN_s42	S0	SPT	N	42	202	wbw-qwen25-persona-adapters	a173f125f301577eb982aedf85db03e6eed221246acd65adb41d331d0730b874
+original	SN_s43	S0	SPT	N	43	202	wbw-qwen25-persona-adapters	b7dfcfde8ef5b89defdd77e8f00ddc8722cbd4ebb61d0bf99ca2df62ae540eeb
+original	SN_s44	S0	SPT	N	44	202	wbw-qwen25-persona-adapters	6848f8f4c853338f95e615b6adbef86a9c3394c6bbed138a9e113716da91205d
+original	SW_s42	S0	SPT	W	42	202	wbw-qwen25-persona-adapters	7a9501d052e45969ccc2e6853d8379bf1bae84ac3a04389a313da7ccae588666
+original	SW_s43	S0	SPT	W	43	202	wbw-qwen25-persona-adapters	4e2239f57c0f192c7e6908fdee678262e8bbf7420be97e8bfb8e0addd19df669
+original	SW_s44	S0	SPT	W	44	202	wbw-qwen25-persona-adapters	6e8bac6b6b842420aefd69dd2a9d7f4c042b51c1057aec63ec20e6df64329208

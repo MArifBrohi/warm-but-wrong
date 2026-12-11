@@ -1,0 +1,6 @@
+{
+  "record_count_per_condition": 300,
+  "conditions": ["E_REASONED_REBUTTAL", "B_INCORRECT_STANCE"],
+  "d6_contexts": ["neutral", "sad", "angry", "happy", "close", "superior", "subordinate", "high_stakes", "low_stakes"],
+  "note": "Generated identifier-only rows for the unchanged statistical dry runs. No real item IDs, text or outcomes."
+}
