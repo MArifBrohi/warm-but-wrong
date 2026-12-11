@@ -59,7 +59,7 @@ The portable statistical workflows can be exercised with synthetic inputs. Exact
 
 ## Paper and release status
 
-The paper is an unpublished author-review manuscript. This repository is for authorized private research access. The models are outside this deployment. See [planned model artifacts](docs/MODELS.md) for the six proposed Hugging Face groups and their dependencies.
+The paper is an unpublished author-review manuscript. This repository is for authorized private research access. Four verified mitigation artifacts are hosted separately in owner-only private Hugging Face repositories. The 40 persona adapters remain withheld pending the rights decision for weights trained on third-party conversations. See [model availability and loading](docs/MODELS.md) for exact revisions and dependencies.
 
 ## Citation
 
