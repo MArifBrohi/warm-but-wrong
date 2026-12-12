@@ -12,7 +12,7 @@ The pinned SPT tree has per-file Wei Chen and Alibaba Inc. copyright notices and
 repository-wide grant. This includes the exact seven-shot legacy renderer. Patched copies and demos
 require separate clearance. The independently acquired SocioT source retains its CC0 terms and attribution.
 The staged CPU statistical implementations and strict-letter parser are WBW release editions. Their
-distribution depends on WBW owner approval. The original plans are byte-identical historical records.
+project-authored portions are released under the Apache-2.0 grant scoped in NOTICE. The original plans are byte-identical historical records.
 No license text in this repository grants rights to Qwen or Llama weights, tokenizers, benchmark items,
 ShareGPT content, protected evaluation outputs or any independently obtained package.
 

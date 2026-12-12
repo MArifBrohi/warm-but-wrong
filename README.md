@@ -59,7 +59,7 @@ The portable statistical workflows can be exercised with synthetic inputs. Exact
 
 ## Paper and release status
 
-The paper is an unpublished author-review manuscript. This repository is for authorized private research access. Four verified mitigation artifacts are hosted separately in owner-only private Hugging Face repositories. The 40 persona adapters remain withheld pending the rights decision for weights trained on third-party conversations. See [model availability and loading](docs/MODELS.md) for exact revisions and dependencies.
+The paper is an unpublished research manuscript. This repository provides the WBW research implementation and cleared aggregate results. Four verified mitigation artifacts are publicly available on Hugging Face. The 40 persona adapters remain withheld pending the rights decision for weights trained on third-party conversations. See [model availability and loading](docs/MODELS.md) for exact revisions and dependencies.
 
 ## Citation
 
@@ -67,4 +67,4 @@ Muhammad Arif and Akhtar Jamil. *Warm but Wrong? Sycophancy Mitigation Durabilit
 
 ## Rights
 
-WBW-owned material is available here for authorized private research access under its existing copyright terms. Any broader software license requires separate approval. See the [notice](NOTICE) and [third-party record](THIRD_PARTY_NOTICES.md) for separate upstream terms and access requirements.
+Project-authored software and its documentation are licensed under [Apache-2.0](LICENSE). See the [notice](NOTICE) and [third-party record](THIRD_PARTY_NOTICES.md) for which materials are covered and for separate attribution, license and access terms.
